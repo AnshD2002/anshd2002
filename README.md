@@ -1,111 +1,240 @@
-
 <div align="center">
-    <a href="https://github.com/ryo-ma/github-profile-trophy">
-        <img src="https://github-profile-trophy.vercel.app/?username=anshd2002&title=Stars,Followers,Commits,Repositories,MultipleLang,PullRequest&theme=onedark" alt="GitHub Profile Trophy">
-    </a>
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:1A1B26,50:3D59A1,100:7AA2F7&height=230&section=header&text=Ansh%20Dabral&fontSize=60&fontColor=C0CAF5&fontAlignY=40&desc=Data%20Engineer&descSize=20&descColor=9AA5CE&descAlignY=62&animation=fadeIn" alt="Ansh Dabral" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=9ECE6A&center=true&vCenter=true&width=860&height=50&lines=Distributed+pipelines+%7C+Real-time+lakehouses+%7C+AI+systems;Kafka+%E2%86%92+Spark+%E2%86%92+Bronze+%E2%86%92+Silver+%E2%86%92+Gold;Quality+gates+on+every+layer;Agentic+workflows+with+full+tracing" alt="Typing SVG" />
+
+<br/>
+
+<a href="#about">About</a> &nbsp;|&nbsp;
+<a href="#stack">Stack</a> &nbsp;|&nbsp;
+<a href="#projects">Projects</a> &nbsp;|&nbsp;
+<a href="#principles">Principles</a> &nbsp;|&nbsp;
+<a href="#problem-solving">Problem Solving</a> &nbsp;|&nbsp;
+<a href="#activity">Activity</a> &nbsp;|&nbsp;
+<a href="#contact">Contact</a>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/ansh-dabral-8847b61b1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/AnshD2002"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:anshdabral182@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<br/>
+<a href="https://leetcode.com/u/anshdabral182/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.hackerrank.com/profile/anshd8218555"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+<a href="https://www.geeksforgeeks.org/user/anshd8218555/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+<a href="https://www.kaggle.com/anshdabral"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+
 </div>
 
+<br/>
+
+## About
+
+I design and build data architectures, ETL/ELT pipelines and AI-backed services. My work centers on four things:
+
+| Area | What I build |
+| :-- | :-- |
+| **Storage** | Medallion lakehouses with clear Bronze, Silver and Gold contracts |
+| **Streaming** | Event-driven ingestion with Kafka and Spark Structured Streaming |
+| **Reliability** | Automated validation gates, monitoring and lineage inside the pipeline |
+| **AI systems** | Stateful multi-LLM agent workflows with tracing and usage tracking |
+
+```python
+class AnshDabral:
+    role = "Data Engineer"
+    location = "Haridwar, India"
+    stack = ["Python", "SQL", "PySpark", "Kafka", "Airflow", "dbt", "Snowflake", "LangGraph"]
+    open_to_work = True
+```
+
+<br/>
+
+## Stack
+
+**Languages & Databases**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=1A1B26)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white&labelColor=1A1B26)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&labelColor=1A1B26)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white&labelColor=1A1B26)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white&labelColor=1A1B26)
+
+**Data Engineering & Orchestration**
+
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white&labelColor=1A1B26)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white&labelColor=1A1B26)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white&labelColor=1A1B26)
+![dbt Core](https://img.shields.io/badge/dbt%20Core-FF694B?style=flat-square&logo=dbt&logoColor=white&labelColor=1A1B26)
+![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white&labelColor=1A1B26)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white&labelColor=1A1B26)
+![Great Expectations](https://img.shields.io/badge/Great%20Expectations-FF6310?style=flat-square&labelColor=1A1B26)
+
+**AI, ML & Backend**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white&labelColor=1A1B26)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square&logo=fastapi&logoColor=white&labelColor=1A1B26)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=1A1B26)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=1A1B26)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square&labelColor=1A1B26)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white&labelColor=1A1B26)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=1A1B26)
+
+**Cloud, DevOps & OS**
+
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white&labelColor=1A1B26)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=1A1B26)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&labelColor=1A1B26)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white&labelColor=1A1B26)
+![Linux](https://img.shields.io/badge/Linux%20(Ubuntu)-E95420?style=flat-square&logo=ubuntu&logoColor=white&labelColor=1A1B26)
+
+<br/>
+
+## Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Real-Time Lakehouse & Observability Platform</h3>
+      <p>Ingests <b>50,000+ simulated daily transaction events</b> into a Medallion architecture with automated data quality gates.</p>
+      <sub><code>Kafka</code> <code>PySpark Streaming</code> <code>Airflow</code> <code>Great Expectations</code> <code>Snowflake</code> <code>dbt Core</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Financial Document Analysis & Fraud Detection</h3>
+      <p>Processes up to <b>2,000 bank statement pages a day</b> with automated balance reconciliation and anomaly detection.</p>
+      <sub><code>Python</code> <code>Django</code> <code>PostgreSQL</code> <code>Agentic AI</code></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Multi-LLM Agentic Orchestration</h3>
+      <p>Stateful multi-model routing with production tracing and token and usage tracking.</p>
+      <sub><code>LangGraph</code> <code>LangChain</code> <code>Langfuse</code> <code>OpenAI</code> <code>Gemini</code></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Architecture: Real-Time Lakehouse</b></summary>
+
+<br/>
+
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart LR
+    A[Transaction events] --> B[Kafka]
+    B --> C[Spark Structured Streaming]
+    C --> D[(Bronze)]
+    D --> E{Great Expectations}
+    E -->|pass| F[(Silver)]
+    E -->|fail| X[Quarantine]
+    F --> G[dbt Core]
+    G --> H[(Gold, Snowflake)]
+    I[Airflow] -.-> C
+    I -.-> E
+    I -.-> G
+```
+
+</details>
+
+<details>
+<summary><b>Architecture: Financial Document Analysis</b></summary>
+
+<br/>
+
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart LR
+    A[Bank statements] --> B[Ingestion service]
+    B --> C[Extraction agent]
+    C --> D[Balance reconciliation]
+    D --> E[Anomaly and fraud checks]
+    E --> F[(PostgreSQL)]
+    F --> G[Django REST API]
+    G --> H[Review output]
+```
+
+</details>
+
+<details>
+<summary><b>Architecture: Multi-LLM Orchestration</b></summary>
+
+<br/>
+
+```mermaid
+%%{init: {'theme':'dark'}}%%
+flowchart LR
+    A[Request] --> B[LangGraph state machine]
+    B --> C{Model router}
+    C --> D[OpenAI]
+    C --> E[Google Gemini]
+    D --> F[Response]
+    E --> F
+    B -.-> L[Langfuse traces and token usage]
+    D -.-> L
+    E -.-> L
+```
+
+</details>
+
+<br/>
+
+## Principles
+
+- **Every layer has a contract.** Bronze keeps raw data, Silver enforces schema and quality, Gold serves business logic.
+- **Bad data gets stopped, not patched.** Validation runs inside the pipeline and failures are isolated.
+- **If it isn't traced, it isn't in production.** Pipelines and LLM calls both need metrics, logs and cost visibility.
+- **Reruns must be safe.** Idempotent jobs and replayable streams over one-off scripts.
+
+<br/>
+
+## Problem Solving
+
 <div align="center">
-    <h2>About Me:</h2>
-    <h3>Hi, I'm Ansh Dabral,</h3>
-    <p>A committed and goal-oriented computer science student looking to pursue a career in the Data Science Domain. Possess excellent knowledge in JAVA, PYTHON, MYSQL. Ability to learn things quickly and capable of working in a fast-paced and team-driven environment. Always ready to learn new things and update my knowledge.</p>
 
- <h3 align="center">Connect with me:</h3>
-    <p align="center">
-        <a href="https://www.linkedin.com/in/ansh-dabral-8847b61b1/" target="blank">
-            <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-        </a>
-        <a href="https://www.kaggle.com/anshdabral" target="blank">
-            <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" width="40" />
-        </a>
-        <a href="https://github.com/AnshD2002" target="blank">
-            <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" />
-        </a>
-    </p>
+<a href="https://leetcode.com/u/anshdabral182/">
+  <img src="https://leetcard.jacoblin.cool/anshdabral182?theme=tokyonight&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
+</a>
 
-   <h3 align="center">Algorithms: </h3>
-   <p align="center">
-   <a href="https://www.geeksforgeeks.org/user/anshd8218555/"><img src="https://repository-images.githubusercontent.com/389729275/371ba38b-8a03-4bff-916c-c3fa5396ceda" alt="GitHub" height="60" width="80" /></a>
-</p>
-    <h3 align="center">Languages:</h3>
-    <table align="center">
-        <tr>
-            <td>Python3</td>
-            <td>R</td>
-            <td>JAVA</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/rstudio/rstudio-original.svg" title="R" alt="R" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="55" height="55"/></td>
-        </tr>
-    </table>
-    <h4 align="center">Best frameworks and main libraries for Python3:</h4>
-    <table>
-        <tr>
-            <td>Pytorch</td>
-            <td>Selenium</td>
-            <td>Numpy</td>
-            <td>Pandas</td>
-            <td>Polars</td>
-            <td>Sklearn</td>
-            <td>OpenCV</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/pytorch/pytorch-original.svg" title="Pytorch" alt="Pytorch" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/selenium/selenium-original.svg" title="Selenium" alt="Selenium" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original-wordmark.svg" title="Numpy" alt="Numpy" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg" title="Pandas" alt="Pandas" width="55" height="55"/></td>
-            <td><img src="https://avatars.githubusercontent.com/u/83768144?s=200&v=4" title="Polars" alt="Polars" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/scikitlearn/scikitlearn-original.svg" title="sklearn" alt="sklearn" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/opencv/opencv-original.svg" title="OpenCV" alt="OpenCV" width="55" height="55"/></td>
-        </tr>
-    </table align="center">
+<br/><br/>
 
-   <h4 align="center">My tools for Data Manipulation & Visualisation:</h4>
-    <table align="center">
-        <tr>
-            <td>Conda</td>
-            <td>Jupyter</td>
-            <td>Spark</td>
-            <td>MySQL</td>
-            <td>Postgres</td>
-            <td>Plotly</td>
-            <td>Matplotlib</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/anaconda/anaconda-original-wordmark.svg" title="Anaconda" alt="Conda" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original-wordmark.svg" title="Jupyter" alt="Jupyter" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/apachespark/apachespark-original-wordmark.svg" title="Spark" alt="Spark" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="Postgres" alt="Postgres" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/plotly/plotly-original.svg" title="Plotly" alt="Plotly" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/matplotlib/matplotlib-original.svg" title="Matplotlib" alt="Matplotlib" width="55" height="55"/></td>
-        </tr>
-    </table>
+<a href="https://leetcode.com/u/anshdabral182/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://www.hackerrank.com/profile/anshd8218555"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
+<a href="https://www.geeksforgeeks.org/user/anshd8218555/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+<a href="https://www.kaggle.com/anshdabral"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 
-   <h4 align="center">OS:</h4>
-    <table align="center">
-        <tr>
-            <td>Windows</td>
-            <td>Ubuntu</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/windows11/windows11-original.svg" title="Windows" alt="Windows" width="55" height="55"/></td>
-            <td><img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" title="Ubuntu" alt="Ubuntu" width="55" height="55"/></td>
-        </tr>
-    </table>
 </div>
 
-<hr>
+<br/>
+
+## Activity
 
 <div align="center">
-    <img width="800" height="220" src="https://streak-stats.demolab.com?user=anshd2002&theme=highcontrast&hide_border=true&border_radius=5&card_width=800" alt="GitHub Streak Stats">
+
+<!-- Trophies: if this host fails, point it at your own Vercel deployment or delete this img and the <br/><br/> below it -->
+<img src="https://github-trophies.vercel.app/?username=anshd2002&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="GitHub Trophies" />
+
+<br/><br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=anshd2002&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshd2002&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=anshd2002&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshd2002&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Contribution Graph" width="100%" />
+
 </div>
 
-<hr>
+<br/>
+
+## Contact
+
+Open to Data Engineering roles. Reach me at [anshdabral182@gmail.com](mailto:anshdabral182@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/ansh-dabral-8847b61b1/).
 
 <div align="center">
-    <img width="600" height="200" src="https://github-readme-stats.vercel.app/api?username=anshd2002&show_icons=true&theme=vision-friendly-dark" alt="GitHub Stats">
-    <img width="400" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshd2002&size_weight=0.0005&count_weight=0.3&layout=compact&theme=vision-friendly-dark" alt="Top Languages">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:3D59A1,100:1A1B26&height=120&section=footer" alt="Footer" width="100%" />
+
 </div>
